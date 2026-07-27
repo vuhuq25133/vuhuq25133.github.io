@@ -547,15 +547,15 @@ Tăng Khả Năng Hồi Máu (HP) UP
 
 Tăng Tốc Độ Hồi Thanh Né Vanishing UP
 
-![BIcn_AilmentProbDown_Trúng Độc (Poison).png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Trúng Độc (Poison).png)
+![BIcn_AilmentProbDown_Poison.png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Poison.png)
 
 Tăng Kháng Độc Trúng Độc (Poison) UP
 
-![BIcn_AilmentProbDown_Chảy Máu (Bleed)ing.png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Chảy Máu (Bleed)ing.png)
+![BIcn_AilmentProbDown_Bleeding.png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Bleed.png)
 
 Tăng Kháng Chảy Máu Chảy Máu (Bleed) UP
 
-![BIcn_AilmentProbDown_Choáng Tê Liệt (Faint).png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Choáng Tê Liệt (Faint).png)
+![BIcn_AilmentProbDown_Faint.png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Faint.png)
 
 Tăng Kháng Choáng Choáng Tê Liệt (Faint) UP
 
@@ -567,19 +567,19 @@ Tăng Kháng Tê Liệt Tê Liệt (Paralyze) UP
 
 Tăng Kháng Khóa Xích Khóa Xích Tê Liệt (Immobilize) UP
 
-![BIcn_AilmentProbDown_Lóa Mắt (Flash).png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Lóa Mắt (Flash).png)
+![BIcn_AilmentProbDown_Flash.png](https://dblegends.net/assets/help/BIcn_AilmentProbDown_Flash.png)
 
 Tăng Kháng Lóa Mắt Lóa Mắt (Flash) UP
 
-![BIcn_AilmentToleUp_Chảy Máu (Bleed)ing.png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Chảy Máu (Bleed)ing.png)
+![BIcn_AilmentToleUp_Bleeding.png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Bleed.png)
 
 Tăng Kháng Chảy Máu Chảy Máu (Bleed) UP
 
-![BIcn_AilmentToleUp_Trúng Độc (Poison).png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Trúng Độc (Poison).png)
+![BIcn_AilmentToleUp_Poison.png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Poison.png)
 
 Tăng Kháng Độc Trúng Độc (Poison) UP
 
-![BIcn_AilmentToleUp_Choáng Tê Liệt (Faint).png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Choáng Tê Liệt (Faint).png)
+![BIcn_AilmentToleUp_Faint.png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Faint.png)
 
 Tăng Kháng Choáng Choáng Tê Liệt (Faint) UP
 
@@ -591,7 +591,7 @@ Tăng Kháng Tê Liệt Tê Liệt (Paralyze) UP
 
 Giảm Thời Gian Bị Khóa Xích DOWN
 
-![BIcn_AilmentToleUp_Lóa Mắt (Flash).png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Lóa Mắt (Flash).png)
+![BIcn_AilmentToleUp_Flash.png](https://dblegends.net/assets/help/BIcn_AilmentToleUp_Flash.png)
 
 Giảm Thời Gian Bị Lóa Mắt DOWN
 
@@ -611,7 +611,7 @@ Tăng Kháng Sát Thương Đâm Xuyên Pierce UP
 
 Tăng Kháng Sát Thương Bộc Phát Explode UP
 
-![BIcn_Choáng Tê Liệt (Faint)_ArtsStrike.png](https://dblegends.net/assets/help/BIcn_Choáng Tê Liệt (Faint)_ArtsStrike.png)
+![BIcn_Faint_ArtsStrike.png](https://dblegends.net/assets/help/BIcn_Faint_ArtsStrike.png)
 
 Hiệu ứng thẻ Strike: Gây Choáng (Choáng Tê Liệt (Faint))
 
@@ -743,15 +743,15 @@ Giảm Khả Năng Hồi Máu (HP) DOWN
 
 Giảm Tốc Độ Hồi Thanh Né Vanishing DOWN
 
-![BIcn_AilmentProbUp_Trúng Độc (Poison).png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Trúng Độc (Poison).png)
+![BIcn_AilmentProbUp_Poison.png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Poison.png)
 
 Giảm Kháng Độc Trúng Độc (Poison) DOWN
 
-![BIcn_AilmentProbUp_Chảy Máu (Bleed)ing.png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Chảy Máu (Bleed)ing.png)
+![BIcn_AilmentProbUp_Bleeding.png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Bleed.png)
 
 Giảm Kháng Chảy Máu Chảy Máu (Bleed) DOWN
 
-![BIcn_AilmentProbUp_Choáng Tê Liệt (Faint).png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Choáng Tê Liệt (Faint).png)
+![BIcn_AilmentProbUp_Faint.png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Faint.png)
 
 Giảm Kháng Choáng Choáng Tê Liệt (Faint) DOWN
 
@@ -763,19 +763,19 @@ Giảm Kháng Tê Liệt Tê Liệt (Paralyze) DOWN
 
 Giảm Kháng Khóa Xích Khóa Xích Tê Liệt (Immobilize) DOWN
 
-![BIcn_AilmentProbUp_Lóa Mắt (Flash).png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Lóa Mắt (Flash).png)
+![BIcn_AilmentProbUp_Flash.png](https://dblegends.net/assets/help/BIcn_AilmentProbUp_Flash.png)
 
 Giảm Kháng Lóa Mắt Lóa Mắt (Flash) DOWN
 
-![BIcn_AilmentToleDown_Chảy Máu (Bleed)ing.png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Chảy Máu (Bleed)ing.png)
+![BIcn_AilmentToleDown_Bleeding.png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Bleed.png)
 
 Giảm Kháng Chảy Máu Chảy Máu (Bleed) DOWN
 
-![BIcn_AilmentToleDown_Trúng Độc (Poison).png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Trúng Độc (Poison).png)
+![BIcn_AilmentToleDown_Poison.png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Poison.png)
 
 Giảm Kháng Độc Trúng Độc (Poison) DOWN
 
-![BIcn_AilmentToleDown_Choáng Tê Liệt (Faint).png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Choáng Tê Liệt (Faint).png)
+![BIcn_AilmentToleDown_Faint.png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Faint.png)
 
 Giảm Kháng Choáng Choáng Tê Liệt (Faint) DOWN
 
@@ -787,7 +787,7 @@ Giảm Kháng Tê Liệt Tê Liệt (Paralyze) DOWN
 
 Tăng Thời Gian Bị Khóa Xích UP
 
-![BIcn_AilmentToleDown_Lóa Mắt (Flash).png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Lóa Mắt (Flash).png)
+![BIcn_AilmentToleDown_Flash.png](https://dblegends.net/assets/help/BIcn_AilmentToleDown_Flash.png)
 
 Tăng Thời Gian Bị Lóa Mắt UP
 
@@ -833,15 +833,15 @@ Icon Trạng Thái | Hiệu Ứng
 
 Khóa Xích Tê Liệt (Immobilize)
 
-![BIcn_Chảy Máu (Bleed)ing.png](https://dblegends.net/assets/help/BIcn_Chảy Máu (Bleed)ing.png)
+![BIcn_Bleeding.png](https://dblegends.net/assets/help/BIcn_Bleed.png)
 
 Chảy Máu (Bleed)
 
-![BIcn_Choáng Tê Liệt (Faint).png](https://dblegends.net/assets/help/BIcn_Choáng Tê Liệt (Faint).png)
+![BIcn_Faint.png](https://dblegends.net/assets/help/BIcn_Faint.png)
 
 Choáng Tê Liệt (Faint)
 
-![BIcn_Lóa Mắt (Flash).png](https://dblegends.net/assets/help/BIcn_Lóa Mắt (Flash).png)
+![BIcn_Flash.png](https://dblegends.net/assets/help/BIcn_Flash.png)
 
 Lóa Mắt (Flash)
 
@@ -849,7 +849,7 @@ Lóa Mắt (Flash)
 
 Tê Liệt (Paralyze)
 
-![BIcn_Trúng Độc (Poison).png](https://dblegends.net/assets/help/BIcn_Trúng Độc (Poison).png)
+![BIcn_Poison.png](https://dblegends.net/assets/help/BIcn_Poison.png)
 
 Trúng Độc (Poison)
 
